@@ -1,0 +1,21 @@
+# Secrets and machine-local files
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+.dev.vars
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
+.venv/
+__pycache__/
+node_modules/
+*.log
+*.sqlite3
